@@ -19,6 +19,7 @@ También en **[app.qwat.cl/mayorista-al-dia](https://app.qwat.cl/mayorista-al-di
 - Filtra por mercados, número de semana o fecha.
 - Alertas de precio y aviso cuando ODEPA publica un día nuevo.
 - Comparte un precio por WhatsApp.
+- **Lo que pagué:** anota tu precio, compáralo con ODEPA y mira lo que pagan otros compradores, también los días en que ODEPA no publica. Anónimo, sin pedir datos personales.
 
 ## Requisitos
 - **Android 8 (API 26) o superior**
@@ -34,5 +35,6 @@ También en **[app.qwat.cl/mayorista-al-dia](https://app.qwat.cl/mayorista-al-di
 
 ## Privacidad
 - [Política de privacidad](PRIVACY_POLICY.md)
+- [Eliminación de datos](DATA_DELETION.md)
 
 **QWAT™** · `hola@qwat.cl` · Desarrollada por Tehilim SpA
