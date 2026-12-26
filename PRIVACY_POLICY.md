@@ -17,7 +17,7 @@ Solo si tú anotas un precio, la app envía: **especie, variedad, mercado, fecha
 - **Identificador aleatorio:** la primera vez que usas la app, esta crea sola un código al azar. No es tu número de teléfono, ni el IMEI, ni tu cuenta de Google, y no se saca de ningún dato del equipo. El servidor no guarda ese código: guarda una huella cifrada (HMAC) que no se puede revertir. Sirve solo para limitar la cantidad de reportes por día, contar personas distintas y permitirte borrar lo que enviaste.
 - **Sin dirección IP:** el servidor no guarda tu dirección IP. Cloudflare, el proveedor del servidor, la procesa para entregar la conexión, según su propia política.
 - **Lo que ven los demás:** solo resúmenes (mediana, mínimo y máximo) de un día, mercado y unidad cuando **3 personas distintas o más** reportaron precios. Nunca se muestra el precio de una sola persona.
-- **Cuánto tiempo se guarda:** los precios se borran solos a los 400 días.
+- **Cuánto tiempo se guarda:** los precios se borran solos a los 400 días, o antes si el servicio llega a su capacidad máxima (se borran primero los más antiguos).
 - **Borrar lo que compartiste:** en la ficha de un producto, «Borrar lo que he compartido» elimina del servidor todos los precios enviados desde tu teléfono. Si desinstalas la app sin borrarlos, quedan anónimos y se eliminan a los 400 días; también puedes escribir a hola@qwat.cl.
 
 ## Qué guarda la app y dónde
